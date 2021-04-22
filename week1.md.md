@@ -1,4 +1,4 @@
-# WEEK2 
+# WEEK1 
 ### HTML(Hyper Text Markup Language)
 **HTML** is the standard markup language for creating Web pages that describes the structure of a Web page and consists of a series of elements.
 ### Basics to write HTML
