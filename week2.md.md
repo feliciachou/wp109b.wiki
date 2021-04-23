@@ -41,23 +41,20 @@
 <h1 style="background-color:hsl(0, 100%, 50%);">hsl(0, 100%, 50%)</h1>
 <p> We also can use CSS and Javascript inside the HTML</p>
 <table>
-<tr></tr>
-<tr></tr>
-<tr></tr>
-<tr></tr>
-<tr></tr>
-<tr></tr>
-Tag	Description
-<table>	Defines a table
-<th>	Defines a header cell in a table
-<tr>	Defines a row in a table
-<td>	Defines a cell in a table
-<caption>	Defines a table caption
-<colgroup>	Specifies a group of one or more columns in a table for formatting
-<col>	Specifies column properties for each column within a <colgroup> element
-<thead>	Groups the header content in a table
-<tbody>	Groups the body content in a table
-<tfoot>	Groups the footer content in a table</table>
+<tr><th>Tag</th>
+<th>Description</th></tr>
+<tr><td><table></td><td>Defines a table</td></tr>
+<tr><td><th></td><td>Defines a header cell in a table</td></tr>
+<tr><td><tr></td><td>Defines a row in a table</td></tr>
+<tr><td><td></td><td>Defines a cell in a table</td></tr>
+<tr><td><caption></td><td>Defines a table caption</td></tr>
+<tr><td><colgroup></td><td>Specifies a group of one or more columns in a table for formatting</td></tr>
+<tr><td><col></td><td>Specifies column properties for each column within a <colgroup> element</td></tr>
+<tr><td><thead></td><td>Groups the header content in a table</td></tr>
+<tr><td><tbody></td><td>Groups the body content in a table</td></tr>
+<tr><td><tfoot></td><td>Groups the footer content in a table</td></tr>
+<a href="https://www.w3schools.com/html/html_form_input_types.asp">This is a link for input types</a>	
+</table>
 </body>
 </html>
 ```
