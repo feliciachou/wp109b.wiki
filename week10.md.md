@@ -43,3 +43,4 @@ for(var x of animallist){
     x.say()
 }
 ```
+https://github.com/feliciachou/wp109b/tree/main/week8
