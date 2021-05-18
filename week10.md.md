@@ -43,4 +43,4 @@ for(var x of animallist){
     x.say()
 }
 ```
-https://github.com/feliciachou/wp109b/tree/main/week8
+https://github.com/feliciachou/wp109b/commit/b01a32af0f4793c6c2ecde50ad9e9accfd9c9c48
