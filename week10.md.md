@@ -1,5 +1,4 @@
 ```
-html
 class animal{
     constructor(name){
         this.name=name
