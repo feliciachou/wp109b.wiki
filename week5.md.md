@@ -3,6 +3,7 @@
 we start to learn through javascript , about the introduction of javascript.
 
 https://www.w3schools.com/js/default.asp
+https://www.w3schools.com/js/js_intro.asp
 
 
 we can open from the web got to **more tools** and then **developer tools** _(ctrl +shift+ I) _ you can see the script of the java script 
