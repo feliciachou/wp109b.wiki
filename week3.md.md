@@ -158,24 +158,24 @@ general sibling selector (~)<br>
 https://www.w3schools.com/css/css_intro.asp <br>
 https://www.w3schools.com/css/css_syntax.asp <br>
 https://www.w3schools.com/css/css_selectors.asp <br>
-https://www.w3schools.com/css/css_howto.asp
-https://www.w3schools.com/css/css_comments.asp
-https://www.w3schools.com/css/css_colors.asp
-https://www.w3schools.com/css/css_background.asp
-https://www.w3schools.com/css/css_website_layout.asp
-https://www.w3schools.com/css/css_border.asp
-https://www.w3schools.com/css/css_margin.asp
-https://www.w3schools.com/css/css_padding.asp
-https://www.w3schools.com/css/css_dimension.asp
-https://www.w3schools.com/css/css_boxmodel.asp
-https://www.w3schools.com/css/css_outline.asp
-https://www.w3schools.com/css/css_font.asp
-https://www.w3schools.com/css/css_icons.asp
-https://www.w3schools.com/css/css_link.asp
-https://www.w3schools.com/css/css_list.asp
-https://www.w3schools.com/css/css_table.asp
-https://www.w3schools.com/css/css_display_visibility.asp
-https://www.w3schools.com/css/css_max-width.asp
-https://www.w3schools.com/css/css_positioning.asp
-https://www.w3schools.com/css/css_overflow.asp
-https://www.w3schools.com/css/css_combinators.asp
+https://www.w3schools.com/css/css_howto.asp <br>
+https://www.w3schools.com/css/css_comments.asp <br>
+https://www.w3schools.com/css/css_colors.asp <br>
+https://www.w3schools.com/css/css_background.asp <br>
+https://www.w3schools.com/css/css_website_layout.asp <br>
+https://www.w3schools.com/css/css_border.asp <br>
+https://www.w3schools.com/css/css_margin.asp <br>
+https://www.w3schools.com/css/css_padding.asp <br>
+https://www.w3schools.com/css/css_dimension.asp <br>
+https://www.w3schools.com/css/css_boxmodel.asp <br>
+https://www.w3schools.com/css/css_outline.asp <br>
+https://www.w3schools.com/css/css_font.asp <br>
+https://www.w3schools.com/css/css_icons.asp <br>
+https://www.w3schools.com/css/css_link.asp <br>
+https://www.w3schools.com/css/css_list.asp <br>
+https://www.w3schools.com/css/css_table.asp <br>
+https://www.w3schools.com/css/css_display_visibility.asp <br>
+https://www.w3schools.com/css/css_max-width.asp <br>
+https://www.w3schools.com/css/css_positioning.asp <br>
+https://www.w3schools.com/css/css_overflow.asp <br>
+https://www.w3schools.com/css/css_combinators.asp <br>
