@@ -31,8 +31,12 @@ Style an element when a user mouses over it<br>
 Style visited and unvisited links differently<br>
 Style an element when it gets focus<br>
 there are many kinds of pseudo elements
-for something like the style of background image or imge or button it quite similar to the HTML one.
+for something like the style of background image or image or button it quite similar to the HTML one.
 </p>
 </html>
 </body>
 ```
+
+In style box you can put it in HTML or CSS 
+
+you can visit my personal blog
