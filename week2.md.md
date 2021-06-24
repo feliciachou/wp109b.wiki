@@ -1,4 +1,24 @@
 #WEEK2
+https://www.w3schools.com/html/html_elements.asp
+https://www.w3schools.com/html/html_attributes.asp
+https://www.w3schools.com/html/html_headings.asp
+https://www.w3schools.com/html/html_paragraphs.asp
+https://www.w3schools.com/html/html_styles.asp
+https://www.w3schools.com/html/html_formatting.asp
+https://www.w3schools.com/html/html_quotation_elements.asp
+https://www.w3schools.com/html/html_comments.asp
+https://www.w3schools.com/html/html_colors.asp
+https://www.w3schools.com/html/html_css.asp
+https://www.w3schools.com/css/css_boxmodel.asp
+https://www.w3schools.com/html/html_links.asp
+https://www.w3schools.com/html/html_images.asp
+https://www.w3schools.com/html/html_tables.asp
+https://www.w3schools.com/html/html_lists.asp
+https://www.w3schools.com/html/html_blocks.asp
+https://www.w3schools.com/html/html_forms.asp
+https://www.w3schools.com/html/html_forms_attributes.asp
+https://www.w3schools.com/html/html_form_elements.asp
+https://www.w3schools.com/html/html_form_input_types.asp
 ```html
 <!DOCTYPE html>
 <html>
