@@ -41,6 +41,7 @@ In style box you can put it in HTML or CSS
 
 you can visit my personal blog
 https://github.com/feliciachou/wp109b/tree/main/week4
+https://feliciachou.github.io/wp109b/week4/homework.html
 
 https://www.w3schools.com/css/css_overflow.asp <br>
 https://www.w3schools.com/css/css_float.asp <br>
