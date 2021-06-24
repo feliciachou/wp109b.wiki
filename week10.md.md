@@ -1,4 +1,4 @@
-```
+``` js
 class animal{
     constructor(name){
         this.name=name
@@ -44,3 +44,69 @@ for(var x of animallist){
 }
 ```
 https://github.com/feliciachou/wp109b/commit/b01a32af0f4793c6c2ecde50ad9e9accfd9c9c48
+
+```js
+var circle = {
+  r:3, 
+  area:function() {
+    return 3.14*this.r*this.r;
+  }
+}
+
+console.log("circle.r=", circle.r);
+
+console.log("circle.area()=", circle.area());
+
+```
+```js
+var circle = {
+  r:3, 
+  area:function() {
+    return 3.14*this.r*this.r;
+  }
+}
+
+console.log("circle.r=", circle.r);
+
+console.log("circle.area()=", circle.area());
+
+```
+```js
+class Circle {
+  constructor(r) {
+    this.r = r
+  }
+  area() {
+    return 3.14*this.r*this.r;
+  }
+}
+
+var c1 = new Circle(1)
+console.log("c1.r=", c1.r);
+console.log("c1.area()=", c1.area());
+var c2 = new Circle(2)
+console.log("c2.area()=", c2.area());
+```
+```js
+class Circle {
+  constructor(r) {
+    this.r = r
+  }
+  setRadius(r) {
+    this.r = r
+    return this
+  }
+  area() {
+    return 3.14*this.r*this.r;
+  }
+}
+
+var c1 = new Circle(1)
+console.log("c1.r=", c1.r);
+console.log("c1.area()=", c1.area());
+var c2 = new Circle(2)
+console.log("c2.area()=", c2.area());
+console.log("c2.setRadius(3).area()=", c2.setRadius(3).area());
+console.log("c2.area()=", c2.area());
+console.log("c2.setRadius(6).setRadius(7).area()=", c2.setRadius(6).setRadius(7).area());
+```
