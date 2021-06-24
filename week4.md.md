@@ -41,3 +41,17 @@ In style box you can put it in HTML or CSS
 
 you can visit my personal blog
 https://github.com/feliciachou/wp109b/tree/main/week4
+
+https://www.w3schools.com/css/css_overflow.asp <br>
+https://www.w3schools.com/css/css_float.asp <br>
+https://www.w3schools.com/css/css_inline-block.asp <br>
+https://www.w3schools.com/css/css_align.asp <br>
+https://www.w3schools.com/css/css_combinators.asp <br>
+https://www.w3schools.com/css/css_pseudo_classes.asp <br>
+https://www.w3schools.com/css/css_pseudo_elements.asp <br>
+https://www.w3schools.com/css/css_image_transparency.asp <br>
+https://www.w3schools.com/css/css_navbar.asp <br>
+https://www.w3schools.com/css/css_dropdowns.asp <br>
+https://www.w3schools.com/css/css_image_gallery.asp <br>
+https://www.w3schools.com/css/css3_borders.asp <br>
+https://www.w3schools.com/css/css3_transitions.asp
