@@ -9,4 +9,18 @@ https://gitlab.com/ccc109/wp/-/tree/master/07-storage<br>
 https://gitlab.com/ccc109/wp/-/tree/master/08-canvas/02-ball<br>
 https://github.com/photonstorm/phaser3-examples<br>
 
+```html
+<!doctype html>
+<script type="module">
+  import {hello} from './hello.js'
+
+  hello()
+</script>
+```
+```js
+export function hello() {
+  console.log('hello!')
+}
+```
+
 source : ccccourse and w3schools
